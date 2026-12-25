@@ -1,0 +1,19 @@
+{
+  "name": "sandspire-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "npm run build && node serve.mjs",
+    "build": "tsc && node build.mjs"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

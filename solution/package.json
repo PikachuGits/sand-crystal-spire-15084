@@ -1,0 +1,21 @@
+{
+  "name": "sandspire",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "npm run build && node serve.mjs",
+    "build": "tsc && node build.mjs",
+    "test": "npm run build && node tests/logic.mjs && node tests/browser.mjs"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1",
+    "typescript": "5.9.3"
+  }
+}

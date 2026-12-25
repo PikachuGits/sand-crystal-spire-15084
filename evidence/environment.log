@@ -1,0 +1,15 @@
+v22.22.3
+10.9.8
+== starter npm ci ==
+
+added 3 packages in 807ms
+== solution npm ci ==
+
+added 4 packages in 849ms
+
+> sandspire@1.0.0 build
+> tsc && node build.mjs
+
+Clean dev smoke • Node v22.22.3 • Chromium 161.0.8219.4
+starter npm run dev, ArrowRight held 240ms • expected eye x increases within 240px, zero page/network errors • actual 67 139 []
+solution npm run dev, ArrowRight held 240ms • expected eye x increases within 240px, zero page/network errors • actual 67 139 []
